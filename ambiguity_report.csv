@@ -1,0 +1,31 @@
+issue_id,document_id,location_line,topic_context,issue_type,evidence_text_excerpt,detected_pattern,proposed_resolution,confidence
+1,doc_001,7,1,boundary_ambiguity,Heading at line 6 followed immediately by heading at line 7,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+2,doc_001,19,2,boundary_ambiguity,Heading at line 18 followed immediately by heading at line 19,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+3,doc_001,36,3,boundary_ambiguity,Heading at line 35 followed immediately by heading at line 36,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+4,doc_001,55,4,boundary_ambiguity,Heading at line 54 followed immediately by heading at line 55,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+5,doc_001,75,5,boundary_ambiguity,Heading at line 74 followed immediately by heading at line 75,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+6,doc_001,93,6,boundary_ambiguity,Heading at line 92 followed immediately by heading at line 93,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+7,doc_001,112,7,boundary_ambiguity,Heading at line 111 followed immediately by heading at line 112,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+8,doc_001,151,9,boundary_ambiguity,Heading at line 150 followed immediately by heading at line 151,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+9,doc_001,170,10,boundary_ambiguity,Heading at line 169 followed immediately by heading at line 170,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+10,doc_001,193,11,boundary_ambiguity,Heading at line 192 followed immediately by heading at line 193,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+11,doc_001,212,12,boundary_ambiguity,Heading at line 211 followed immediately by heading at line 212,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+12,doc_001,247,13,boundary_ambiguity,Heading at line 246 followed immediately by heading at line 247,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+13,doc_001,266,14,boundary_ambiguity,Heading at line 265 followed immediately by heading at line 266,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+14,doc_001,285,15,boundary_ambiguity,Heading at line 284 followed immediately by heading at line 285,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+15,doc_001,311,16,boundary_ambiguity,Heading at line 310 followed immediately by heading at line 311,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+16,doc_001,332,1,boundary_ambiguity,Heading at line 331 followed immediately by heading at line 332,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+17,doc_001,333,2,boundary_ambiguity,Heading at line 332 followed immediately by heading at line 333,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+18,doc_001,334,3,boundary_ambiguity,Heading at line 333 followed immediately by heading at line 334,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+19,doc_001,335,4,boundary_ambiguity,Heading at line 334 followed immediately by heading at line 335,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+20,doc_001,336,5,boundary_ambiguity,Heading at line 335 followed immediately by heading at line 336,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+21,doc_001,337,6,boundary_ambiguity,Heading at line 336 followed immediately by heading at line 337,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+22,doc_001,338,7,boundary_ambiguity,Heading at line 337 followed immediately by heading at line 338,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+23,doc_001,371,UN_371,boundary_ambiguity,Heading at line 370 followed immediately by heading at line 371,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+24,doc_001,383,4,boundary_ambiguity,Heading at line 382 followed immediately by heading at line 383,adjacent_headings_no_body,Review whether these should be merged or separated.,0.8
+25,doc_001,64,4.2,unresolved_reference,4.2 refers to 31 which is not defined,ref_to_missing_topic,Create ghost node 31; ask human to confirm or reassign.,0.9
+26,doc_001,207,11.3,unresolved_reference,11.3 refers to 20 which is not defined,ref_to_missing_topic,Create ghost node 20; ask human to confirm or reassign.,0.9
+27,doc_001,225,12.3,boundary_ambiguity,Topic 12.3 clustered into 2 semantic groups.,semantic_clusters_in_section,Consider splitting into separate numbered topics.,0.75
+28,doc_001,0,,orphan_attachment_ambiguous,Orphan block 'ZONE-C PORTFOLIO PROTECTION PROTOCOL (ZCPP)...' weakly matches topics (score 0.59).,low_similarity_orphan,Manually review and attach this orphan block.,0.7
+29,doc_001,2,,orphan_attachment_ambiguous,Orphan block 'Version 2.1...' weakly matches topics (score 0.22).,low_similarity_orphan,Manually review and attach this orphan block.,0.7
+30,doc_001,4,,orphan_attachment_ambiguous,Orphan block '012)...' weakly matches topics (score 0.23).,low_similarity_orphan,Manually review and attach this orphan block.,0.7
