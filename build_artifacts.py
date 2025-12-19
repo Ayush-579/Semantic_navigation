@@ -8,7 +8,7 @@ from semantic_layer import (
     resolve_missing_children_semantically,
 )
 
-# ---------- Helpers ----------
+
 
 def sanitize_label(text: str) -> str:
     """
@@ -18,7 +18,7 @@ def sanitize_label(text: str) -> str:
     return text.replace(":", " -")
 
 
-# ---------- Main pipeline ----------
+
 
 def build_all():
     # 1) Structural parse

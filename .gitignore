@@ -1,35 +1,32 @@
-# Python bytecode / cache
+
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
 *.pkl
 
-# Virtual environments
+
 .venv/
 venv/
 .env/
 env/
 .semantic_venv/
 
-# OS / editor junk
+
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
 *.swp
 
-# Logs / temp
+
 *.log
 *.tmp
 *.bak
 
-# Build artifacts & reports
 
 
-# Project-specific generated files
 
-
-# Model / embedding caches 
+ 
 .cache/
 .embeddings/
